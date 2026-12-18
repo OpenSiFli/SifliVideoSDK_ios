@@ -1,0 +1,6 @@
+framework module SifliVideoSDK {
+  umbrella header "SifliVideoSDK.h"
+  export *
+
+  module * { export * }
+}
